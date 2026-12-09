@@ -1433,7 +1433,7 @@ func TestResourceMetadataPrecedenceAndOptionalFields(t *testing.T) {
 }
 
 func TestMatchedAuthorizationEndpointSuppressesStaticFallback(t *testing.T) {
-	config := &authz.Config{Endpoints: []authz.Endpoint{{Path: "/v1/models/{model}/predict"}}}
+	config := &authz.Config{Endpoints: []authz.Endpoint{{Path: "/v1/models/*/predict"}}}
 	config.PrepareEndpoints()
 
 	tests := []struct {

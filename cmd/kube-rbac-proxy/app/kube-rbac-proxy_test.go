@@ -933,7 +933,7 @@ func TestBuildProtectedHandlerAuditsFormat2Ownership(t *testing.T) {
 				Namespace: "format1-namespace",
 			},
 			Endpoints: []authz.Endpoint{{
-				Path: "/v1/models/{model}/predict",
+				Path: "/v1/models/*/predict",
 				Mappings: []authz.EndpointMapping{{
 					Methods: []string{http.MethodPost},
 					Resources: []authz.EndpointResourceRule{{
